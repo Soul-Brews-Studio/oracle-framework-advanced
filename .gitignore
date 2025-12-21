@@ -1,0 +1,21 @@
+# Ephemeral (not tracked)
+ψ/active/
+ψ/memory/logs/
+
+# External repos (symlinks)
+ψ/incubate/
+ψ/learn/
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Environment
+.env
+.env.local
+
+# Secrets
+.secrets/
